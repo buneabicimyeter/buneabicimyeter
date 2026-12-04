@@ -324,8 +324,8 @@ STACK = [
      "Responsive interfaces, admin panels and dashboards in React, HTML, CSS and JavaScript."),
     ("~/backend", "backend & systems", ["nodejs", "php", "py", "vscode"],
      "APIs, automation tools and server-side systems with Node.js, PHP and Python."),
-    ("~/fivem", "fivem & bots", ["lua", "fivem", "discord"],
-     "Custom scripts and roleplay mechanics in Lua on QBCore / QBX, plus the Discord bots around them."),
+    ("~/verbsly", "verbsly studio", ["react", "php", "discord"],
+     "Websites for businesses under Verbsly Studio, plus the Discord bots and tools around them."),
 ]
 
 
@@ -371,7 +371,7 @@ def stack_svg():
                 f'animation-delay:{d0 + .6 + j * .08:.2f}s">{esc(line)}</text>'
             )
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img"
-     aria-label="Tech stack: React, HTML, CSS, JavaScript, Node.js, PHP, Python, Lua, FiveM, Discord">
+     aria-label="Tech stack: React, HTML, CSS, JavaScript, Node.js, PHP, Python, Discord">
   <title>{PROMPT_USER}@github ~ $ ./stack.sh</title>
   <style>{COMMON_CSS}
     .pop {{ opacity: 0; transform-box: fill-box; transform-origin: center;
@@ -419,7 +419,8 @@ def live_blocks(user):
     now = dt.datetime.now(dt.timezone.utc)
     profile = api(f"/users/{user}")
     repos = [r for r in api(f"/users/{user}/repos?per_page=100&type=owner")
-             if not r["fork"] and not r["archived"] and r["name"].lower() != user.lower()]
+             if not r["fork"] and not r["archived"] and r["name"].lower() != user.lower()
+             and "fivem" not in r["name"].lower()]
     repos.sort(key=lambda r: (-r["stargazers_count"], r["pushed_at"]), reverse=False)
 
     name_w = max((len(r["name"]) for r in repos), default=10) + 1
