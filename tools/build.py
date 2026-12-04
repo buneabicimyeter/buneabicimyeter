@@ -322,9 +322,9 @@ def whoami_svg(s):
 STACK = [
     ("~/frontend", "frontend", ["react", "html", "css", "js"],
      "Responsive interfaces, admin panels and dashboards in React, HTML, CSS and JavaScript."),
-    ("~/backend", "backend & systems", ["nodejs", "php", "py", "vscode"],
-     "APIs, automation tools and server-side systems with Node.js, PHP and Python."),
-    ("~/verbsly", "verbsly studio", ["react", "php", "discord"],
+    ("~/backend", "backend & systems", ["nodejs", "php", "py", "lua"],
+     "APIs, automation tools and server-side systems with Node.js, PHP, Python and Lua."),
+    ("~/verbsly", "verbsly studio", ["html", "vscode", "discord"],
      "Websites for businesses under Verbsly Studio, plus the Discord bots and tools around them."),
 ]
 
@@ -371,7 +371,7 @@ def stack_svg():
                 f'animation-delay:{d0 + .6 + j * .08:.2f}s">{esc(line)}</text>'
             )
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img"
-     aria-label="Tech stack: React, HTML, CSS, JavaScript, Node.js, PHP, Python, Discord">
+     aria-label="Tech stack: React, HTML, CSS, JavaScript, Node.js, PHP, Python, Lua, Discord">
   <title>{PROMPT_USER}@github ~ $ ./stack.sh</title>
   <style>{COMMON_CSS}
     .pop {{ opacity: 0; transform-box: fill-box; transform-origin: center;
