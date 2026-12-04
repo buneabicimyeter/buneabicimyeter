@@ -37,8 +37,8 @@ jobs:
             echo "cards unchanged"
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "asil"
+          git config user.email "asilturkcandar39@gmail.com"
           git add assets/contributions.svg assets/whoami.svg assets/stack.svg README.md
           git commit -m "Refresh profile cards and live README blocks"
           git push
