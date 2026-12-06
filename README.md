@@ -59,12 +59,12 @@ total 4
 <!-- live:gitlog -->
 ```console
 yoruldum@github ~ $ git log --all --oneline -6
-4f38c93  yoruldum-sound-finder        Rename project to yoruldum-sound-finder…    23 hours ago
-56d871e  yoruldum-downloader          Rename project to yoruldum-downloader…      23 hours ago
-08306c2  yoruldum-backdoor-blocklist  Rename project to…                          23 hours ago
+9ee08b0  yoruldum-sound-finder        v1.2.0: verbsly design and update check     10 hours ago
+74fd386  yoruldum-downloader          v1.2.0: verbsly design and update check     10 hours ago
+4f38c93  yoruldum-sound-finder        Rename project to yoruldum-sound-finder…    1 day ago
+56d871e  yoruldum-downloader          Rename project to yoruldum-downloader…      1 day ago
+08306c2  yoruldum-backdoor-blocklist  Rename project to…                          1 day ago
 754162d  yoruldum-downloader          Add files via upload                        3 weeks ago
-fb805dc  yoruldum-downloader          Initial commit                              3 weeks ago
-d854ba6  yoruldum-sound-finder        Add files via upload                        3 weeks ago
 ```
 <!-- /live:gitlog -->
 
@@ -78,7 +78,7 @@ d854ba6  yoruldum-sound-finder        Add files via upload                      
 <!-- live:uptime -->
 ```console
 yoruldum@github ~ $ uptime
-up 1y 4mo · 4 public repos · 22 ★ · 4 followers · last push 22 hours ago
+up 1y 4mo · 4 public repos · 22 ★ · 4 followers · last push 10 hours ago
 langs: Python ×2  JavaScript ×2
 ```
 <!-- /live:uptime -->
