@@ -51,20 +51,20 @@ yoruldum@github ~ $ ls -l ~/projects
 total 4
 ★ 7   Python      yoruldum-png-to-webp/         Simple Python script that batch converts PNG images in a…
 ★ 5   Python      yoruldum-backdoor-blocklist/  A community-curated domain blocklist for FiveM /…
-★ 5   JavaScript  yoruldum-downloader/          Chrome extension that downloads video, audio, subtitles…
 ★ 5   JavaScript  yoruldum-sound-finder/        Chrome extension that identifies the song playing in any…
+★ 5   JavaScript  yoruldum-downloader/          Chrome extension that downloads video, audio, subtitles…
 ```
 <!-- /live:projects -->
 
 <!-- live:gitlog -->
 ```console
 yoruldum@github ~ $ git log --all --oneline -6
-9ee08b0  yoruldum-sound-finder        v1.2.0: verbsly design and update check     5 days ago
-74fd386  yoruldum-downloader          v1.2.0: verbsly design and update check     5 days ago
-4f38c93  yoruldum-sound-finder        Rename project to yoruldum-sound-finder…    6 days ago
-56d871e  yoruldum-downloader          Rename project to yoruldum-downloader…      6 days ago
-08306c2  yoruldum-backdoor-blocklist  Rename project to…                          6 days ago
-754162d  yoruldum-downloader          Add files via upload                        4 weeks ago
+241db5c  yoruldum-downloader    v1.2.5: random 6-digit file numbers         9 hours ago
+9e809b0  yoruldum-downloader    v1.2.4: recover from canceled or failed…    9 hours ago
+1b91494  yoruldum-downloader    Write Zone.Identifier without blank lines   9 hours ago
+475b5af  yoruldum-downloader    v1.2.3: harden the bridge's bulk file…      9 hours ago
+92ec25b  yoruldum-downloader    v1.2.2: bulk downloads really ask only…     9 hours ago
+9ee08b0  yoruldum-sound-finder  v1.2.0: verbsly design and update check     6 days ago
 ```
 <!-- /live:gitlog -->
 
@@ -78,7 +78,7 @@ yoruldum@github ~ $ git log --all --oneline -6
 <!-- live:uptime -->
 ```console
 yoruldum@github ~ $ uptime
-up 1y 4mo · 4 public repos · 22 ★ · 5 followers · last push 5 days ago
+up 1y 4mo · 4 public repos · 22 ★ · 5 followers · last push 9 hours ago
 langs: Python ×2  JavaScript ×2
 ```
 <!-- /live:uptime -->
