@@ -48,23 +48,25 @@ from day one. → verbsly.com
 <!-- live:projects -->
 ```console
 yoruldum@github ~ $ ls -l ~/projects
-total 4
-★ 7   Python      yoruldum-png-to-webp/         Simple Python script that batch converts PNG images in a…
-★ 5   Python      yoruldum-backdoor-blocklist/  A community-curated domain blocklist for FiveM /…
-★ 5   JavaScript  yoruldum-sound-finder/        Chrome extension that identifies the song playing in any…
-★ 5   JavaScript  yoruldum-downloader/          Chrome extension that downloads video, audio, subtitles…
+total 6
+★ 7   Python      yoruldum-png-to-webp/           Simple Python script that batch converts PNG images in a…
+★ 5   Python      yoruldum-backdoor-blocklist/    A community-curated domain blocklist for FiveM /…
+★ 5   JavaScript  yoruldum-sound-finder/          Chrome extension that identifies the song playing in any…
+★ 5   JavaScript  yoruldum-downloader/            Chrome extension that downloads video, audio, subtitles…
+★ 0   JavaScript  yoruldum-roblox-server-finder/  Chrome extension that finds the Roblox server a player…
+★ 0   JavaScript  yoruldum-volume-master/         Chrome extension that turns any tab up to 600%, boosts…
 ```
 <!-- /live:projects -->
 
 <!-- live:gitlog -->
 ```console
 yoruldum@github ~ $ git log --all --oneline -6
-241db5c  yoruldum-downloader    v1.2.5: random 6-digit file numbers         9 hours ago
-9e809b0  yoruldum-downloader    v1.2.4: recover from canceled or failed…    9 hours ago
-1b91494  yoruldum-downloader    Write Zone.Identifier without blank lines   9 hours ago
-475b5af  yoruldum-downloader    v1.2.3: harden the bridge's bulk file…      9 hours ago
-92ec25b  yoruldum-downloader    v1.2.2: bulk downloads really ask only…     9 hours ago
-9ee08b0  yoruldum-sound-finder  v1.2.0: verbsly design and update check     6 days ago
+3e0bfb0  yoruldum-volume-master         Add screenshots to README                   14 hours ago
+f1f78df  yoruldum-volume-master         Harden the in-page panel                    14 hours ago
+433840c  yoruldum-roblox-server-finder  Harden the in-page panel                    14 hours ago
+27663bb  yoruldum-volume-master         yoruldum-volume-master v1.0.0               14 hours ago
+4e60519  yoruldum-roblox-server-finder  Open as a rounded in-page panel             14 hours ago
+44809e5  yoruldum-roblox-server-finder  Update extension icon                       15 hours ago
 ```
 <!-- /live:gitlog -->
 
@@ -78,8 +80,8 @@ yoruldum@github ~ $ git log --all --oneline -6
 <!-- live:uptime -->
 ```console
 yoruldum@github ~ $ uptime
-up 1y 4mo · 4 public repos · 22 ★ · 5 followers · last push 9 hours ago
-langs: Python ×2  JavaScript ×2
+up 1y 4mo · 6 public repos · 22 ★ · 5 followers · last push 14 hours ago
+langs: JavaScript ×4  Python ×2
 ```
 <!-- /live:uptime -->
 
