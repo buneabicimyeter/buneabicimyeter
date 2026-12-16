@@ -48,25 +48,26 @@ from day one. → verbsly.com
 <!-- live:projects -->
 ```console
 yoruldum@github ~ $ ls -l ~/projects
-total 6
+total 7
 ★ 7   Python      yoruldum-png-to-webp/           Simple Python script that batch converts PNG images in a…
 ★ 5   Python      yoruldum-backdoor-blocklist/    A community-curated domain blocklist for FiveM /…
 ★ 5   JavaScript  yoruldum-sound-finder/          Chrome extension that identifies the song playing in any…
 ★ 5   JavaScript  yoruldum-downloader/            Chrome extension that downloads video, audio, subtitles…
 ★ 2   JavaScript  yoruldum-roblox-server-finder/  Chrome extension that finds the Roblox server a player…
 ★ 1   JavaScript  yoruldum-volume-master/         Chrome extension that turns any tab up to 600%, boosts…
+★ 1   PowerShell  yoruldum-plugins/               A personal collection of Claude Code plugins, linked to…
 ```
 <!-- /live:projects -->
 
 <!-- live:gitlog -->
 ```console
 yoruldum@github ~ $ git log --all --oneline -6
-3e0bfb0  yoruldum-volume-master         Add screenshots to README                   3 days ago
-f1f78df  yoruldum-volume-master         Harden the in-page panel                    3 days ago
-433840c  yoruldum-roblox-server-finder  Harden the in-page panel                    3 days ago
-27663bb  yoruldum-volume-master         yoruldum-volume-master v1.0.0               3 days ago
-4e60519  yoruldum-roblox-server-finder  Open as a rounded in-page panel             3 days ago
-44809e5  yoruldum-roblox-server-finder  Update extension icon                       3 days ago
+e3063d4  yoruldum-plugins               Add yoruldum-plugins marketplace v1.0.0     5 hours ago
+3e0bfb0  yoruldum-volume-master         Add screenshots to README                   4 days ago
+f1f78df  yoruldum-volume-master         Harden the in-page panel                    4 days ago
+433840c  yoruldum-roblox-server-finder  Harden the in-page panel                    4 days ago
+27663bb  yoruldum-volume-master         yoruldum-volume-master v1.0.0               4 days ago
+4e60519  yoruldum-roblox-server-finder  Open as a rounded in-page panel             4 days ago
 ```
 <!-- /live:gitlog -->
 
@@ -80,8 +81,8 @@ f1f78df  yoruldum-volume-master         Harden the in-page panel                
 <!-- live:uptime -->
 ```console
 yoruldum@github ~ $ uptime
-up 1y 4mo · 6 public repos · 25 ★ · 5 followers · last push 3 days ago
-langs: JavaScript ×4  Python ×2
+up 1y 4mo · 7 public repos · 26 ★ · 5 followers · last push 5 hours ago
+langs: JavaScript ×4  Python ×2  PowerShell ×1
 ```
 <!-- /live:uptime -->
 
