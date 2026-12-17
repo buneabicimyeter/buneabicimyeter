@@ -62,12 +62,12 @@ total 7
 <!-- live:gitlog -->
 ```console
 yoruldum@github ~ $ git log --all --oneline -6
-e3063d4  yoruldum-plugins               Add yoruldum-plugins marketplace v1.0.0     21 hours ago
-3e0bfb0  yoruldum-volume-master         Add screenshots to README                   4 days ago
-f1f78df  yoruldum-volume-master         Harden the in-page panel                    4 days ago
-433840c  yoruldum-roblox-server-finder  Harden the in-page panel                    4 days ago
-27663bb  yoruldum-volume-master         yoruldum-volume-master v1.0.0               4 days ago
-4e60519  yoruldum-roblox-server-finder  Open as a rounded in-page panel             4 days ago
+e3063d4  yoruldum-plugins               Add yoruldum-plugins marketplace v1.0.0     1 day ago
+3e0bfb0  yoruldum-volume-master         Add screenshots to README                   5 days ago
+f1f78df  yoruldum-volume-master         Harden the in-page panel                    5 days ago
+433840c  yoruldum-roblox-server-finder  Harden the in-page panel                    5 days ago
+27663bb  yoruldum-volume-master         yoruldum-volume-master v1.0.0               5 days ago
+4e60519  yoruldum-roblox-server-finder  Open as a rounded in-page panel             5 days ago
 ```
 <!-- /live:gitlog -->
 
@@ -81,7 +81,7 @@ f1f78df  yoruldum-volume-master         Harden the in-page panel                
 <!-- live:uptime -->
 ```console
 yoruldum@github ~ $ uptime
-up 1y 4mo · 7 public repos · 26 ★ · 5 followers · last push 21 hours ago
+up 1y 4mo · 7 public repos · 26 ★ · 5 followers · last push 1 day ago
 langs: JavaScript ×4  Python ×2  PowerShell ×1
 ```
 <!-- /live:uptime -->
