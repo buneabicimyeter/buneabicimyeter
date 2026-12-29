@@ -50,8 +50,8 @@ from day one. → verbsly.com
 yoruldum@github ~ $ ls -l ~/projects
 total 7
 ★ 7   Python      yoruldum-png-to-webp/           Simple Python script that batch converts PNG images in a…
+★ 6   JavaScript  yoruldum-sound-finder/          Chrome extension that identifies the song playing in any…
 ★ 5   Python      yoruldum-backdoor-blocklist/    A community-curated domain blocklist for FiveM /…
-★ 5   JavaScript  yoruldum-sound-finder/          Chrome extension that identifies the song playing in any…
 ★ 5   JavaScript  yoruldum-downloader/            Chrome extension that downloads video, audio, subtitles…
 ★ 3   JavaScript  yoruldum-roblox-server-finder/  Chrome extension that finds the Roblox server a player…
 ★ 2   JavaScript  yoruldum-volume-master/         Chrome extension that turns any tab up to 600%, boosts…
@@ -62,7 +62,7 @@ total 7
 <!-- live:gitlog -->
 ```console
 yoruldum@github ~ $ git log --all --oneline -6
-1fc1c5b  yoruldum-plugins        Install from original marketplaces and…     6 days ago
+1fc1c5b  yoruldum-plugins        Install from original marketplaces and…     1 week ago
 60d3418  yoruldum-plugins        Move FiveM skills to their own repository   1 week ago
 2d4d104  yoruldum-plugins        Add fivem-map-studio skills and…            1 week ago
 e3063d4  yoruldum-plugins        Add yoruldum-plugins marketplace v1.0.0     1 week ago
@@ -81,7 +81,7 @@ f1f78df  yoruldum-volume-master  Harden the in-page panel                    2 w
 <!-- live:uptime -->
 ```console
 yoruldum@github ~ $ uptime
-up 1y 4mo · 7 public repos · 29 ★ · 5 followers · last push 6 days ago
+up 1y 4mo · 7 public repos · 30 ★ · 5 followers · last push 1 week ago
 langs: JavaScript ×4  Python ×2  PowerShell ×1
 ```
 <!-- /live:uptime -->
