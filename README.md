@@ -63,7 +63,7 @@ total 8
 <!-- live:gitlog -->
 ```console
 yoruldum@github ~ $ git log --all --oneline -6
-8fea250  yoruldum-fps-limiter    Yoruldum FPS Limiter 1.1.0                  8 hours ago
+8fea250  yoruldum-fps-limiter    Yoruldum FPS Limiter 1.1.0                  21 hours ago
 1fc1c5b  yoruldum-plugins        Install from original marketplaces and…     1 week ago
 60d3418  yoruldum-plugins        Move FiveM skills to their own repository   1 week ago
 2d4d104  yoruldum-plugins        Add fivem-map-studio skills and…            1 week ago
@@ -82,7 +82,7 @@ e3063d4  yoruldum-plugins        Add yoruldum-plugins marketplace v1.0.0     2 w
 <!-- live:uptime -->
 ```console
 yoruldum@github ~ $ uptime
-up 1y 4mo · 8 public repos · 32 ★ · 5 followers · last push 8 hours ago
+up 1y 4mo · 8 public repos · 32 ★ · 5 followers · last push 21 hours ago
 langs: JavaScript ×4  Python ×2  PowerShell ×1  C# ×1
 ```
 <!-- /live:uptime -->
