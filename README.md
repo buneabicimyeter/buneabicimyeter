@@ -63,9 +63,9 @@ total 8
 <!-- live:gitlog -->
 ```console
 yoruldum@github ~ $ git log --all --oneline -6
-59048ce  yoruldum-fps-limiter  Yoruldum FPS Limiter 1.3.0                  9 hours ago
-132be06  yoruldum-fps-limiter  Yoruldum FPS Limiter 1.2.0                  9 hours ago
-2f632ef  yoruldum-downloader   v1.2.6: fix setup.bat closing right away    9 hours ago
+59048ce  yoruldum-fps-limiter  Yoruldum FPS Limiter 1.3.0                  22 hours ago
+132be06  yoruldum-fps-limiter  Yoruldum FPS Limiter 1.2.0                  22 hours ago
+2f632ef  yoruldum-downloader   v1.2.6: fix setup.bat closing right away    22 hours ago
 8fea250  yoruldum-fps-limiter  Yoruldum FPS Limiter 1.1.0                  1 day ago
 1fc1c5b  yoruldum-plugins      Install from original marketplaces and…     1 week ago
 60d3418  yoruldum-plugins      Move FiveM skills to their own repository   1 week ago
@@ -82,7 +82,7 @@ yoruldum@github ~ $ git log --all --oneline -6
 <!-- live:uptime -->
 ```console
 yoruldum@github ~ $ uptime
-up 1y 5mo · 8 public repos · 32 ★ · 5 followers · last push 9 hours ago
+up 1y 5mo · 8 public repos · 32 ★ · 5 followers · last push 22 hours ago
 langs: JavaScript ×4  Python ×2  PowerShell ×1  C# ×1
 ```
 <!-- /live:uptime -->
